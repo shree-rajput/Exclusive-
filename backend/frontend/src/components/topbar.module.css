@@ -1,0 +1,24 @@
+.topBar{
+  background:black;
+  color:white;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:20px;
+  font-size:14px;
+  padding:8px;
+}
+
+.shopNow{
+  margin-left:10px;
+  text-decoration:underline;
+  cursor:pointer;
+}
+
+.language{
+  position:absolute;
+  right:30px;
+  background:black;
+  color:white;
+  border:none;
+}
